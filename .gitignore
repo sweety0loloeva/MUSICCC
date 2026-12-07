@@ -1,0 +1,23 @@
+# Секреты и окружение
+.env
+*.env
+!*.env.example
+cookies.txt
+
+# База данных, кэш и скачанные файлы
+data/
+downloads/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.spotify_cache*
+
+bot
+*.exe
+*.out
+*.test
+vendor/
+.idea/
+.vscode/
+.DS_Store
